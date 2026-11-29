@@ -1,85 +1,7 @@
-<?xml version="1.0" encoding="utf-8"?><yml_catalog date="2026-11-28 15:59"><shop><name>bono</name>
+<?xml version="1.0" encoding="utf-8"?><yml_catalog date="2026-11-29 13:00"><shop><name>bono</name>
 <company />
 <url>https://bonocase.com.ua</url>
-<currencies><currency id="UAH" rate="1.00" /><currency id="USD" rate="28.000000" /></currencies><categories><category id="924818">Захисне скло</category><category id="924819" parentId="924818">Захисне скло для телефонів</category><category id="924821" parentId="924818">Захисне скло для планшетів</category><category id="924822" parentId="924818">Захисне скло для смарт-годинників</category><category id="932882">Гідрогелева плівка</category><category id="932883">Чохли</category><category id="932884">Повербанк</category><category id="932885">Зарядні пристрої</category><category id="939405" parentId="932883">Чохли для телефонів</category><category id="939406" parentId="932883">Чохли для планшетів</category><category id="939407" parentId="932883">Чохли для навушників</category><category id="939408" parentId="932883">Чохли та сумки для ноутбуків</category><category id="939409" parentId="924819">Захисне скло для iPhone</category><category id="939618">Догляд за екраном</category><category id="947459" parentId="947522">Гідрогелева плівка для iPhone</category><category id="947522" parentId="932882">Гідрогелева плівка на телефон</category><category id="949492" parentId="932885">Мережеві зарядні пристрої</category><category id="950822" parentId="924821">Захисне скло для Apple iPad</category><category id="950823" parentId="924822">Захисне скло для Apple Watch</category><category id="961647" parentId="939405">Чохли на iPhone</category><category id="961648" parentId="939406">Чохли для iPad</category><category id="961649" parentId="939408">Чохли для MacBook</category><category id="961663">Кабелі та адаптери</category><category id="961664" parentId="961663">Кабелі</category><category id="961665" parentId="961663">USB-хаб</category><category id="961666">Тримачі та підставки</category><category id="961668" parentId="961666">Підставка для ноутбука</category></categories><offers><offer id="10562062" available="false"><name>Мережевий зарядний пристрій  Resolute Power ARP- 544 100W GaN 2m Black (ARM) ArmorStandart 73177</name><quantity_in_stock>0</quantity_in_stock>
-<description><![CDATA[<h2>Опис товару</h2>
-<div>
-<p><span style=" color: rgb(0, 0, 0); background-color: rgb(248, 202, 198);"><strong>Увага! Цей пристрій не є&nbsp;зарядною станцією чи повербанком. Він працює ВИКЛЮЧНО від електромережі (220В) і не має вбудованого акумулятора.</strong></span></p>
-<p><strong>Мережевий зарядний пристрій ArmorStandart Resolute Power ARP-544</strong> - універсальне рішення для зарядки та живлення сучасних електронних пристроїв. Завдяки технології GaN (Галлій-нітрид) пристрій компактний та ефективний, забезпечує швидке та стабільне заряджання.</p>
-<p><strong>Ідеальний варіант для організації робочого місяця:</strong></p>
-<p>5 розеток дозволять одночасно під'єднати до живлення комп'ютер, монітор, колонки й роутер, а завдяки USB виходам з високою потужністю Ви зможете заряджати будь-які електронні пристрої, такі як смартфони, планшети, смартгодинники та навіть ноутбуки.</p>
-<p><strong>Основні характеристики:</strong></p>
-<ul>
-<li>5 розеток для підключення електроприладів Загальна вихідна потужність розеток змінного струму: 3680Вт.</li>
-<li>4 порти Smart USB та 4 порти USB-C для заряджання гаджетів і ноутбуків.</li>
-<li>Сумісність із широким спектром пристроїв, включаючи Apple Macbook, Samsung, Huawei, Dell, HP тощо.</li>
-</ul>
-<p><strong>Особливості:</strong></p>
-<ol>
-<li><strong>Управління:</strong> Повний контроль над джерелом живлення одним вимикачем, що робить процес заряджання безпечним та зручним.</li>
-<li><strong>Безпека:</strong> Пристрій відповідає вимогам до кабелів великої потужності, що забезпечує менший опір, знижене навантаження та безпечне функціонування.</li>
-<li><strong>Дизайн:</strong> Унікальний зовнішній вигляд із компактним тривимірним дизайном, що дозволяє підключати більше приладів на меншій площі.</li>
-<li><strong>Багаторівневий захист:</strong> Захист від перевантаження по струму, захист від перенапруги, захист від короткого замикання, захист від перегріву, що забезпечує надійну роботу та безпеку пристроїв.</li>
-</ol>
-<p><strong>Технічні параметри:</strong></p>
-<ul>
-<li><strong>Вихід розеток:</strong> 230 В ~ 60 Гц, 16A, 3680 Вт макс.</li>
-<li><strong>Вхід:</strong> 220-250 В ~ 50/60 Гц, 2 А макс.</li>
-<li><strong>Вихід USB-C: </strong>5В ⎓ 3A, 9В ⎓ 3A, 12В ⎓ 3A, 15В ⎓ 3A, 20В ⎓ 5A</li>
-<li><strong>Вихід PPS:</strong> 3,3В-20В, 5А (100 Вт макс.)</li>
-<li><strong>Вихід USB-A: </strong>4,5В ⎓ 5A, 5В ⎓ 4,5A, 5В ⎓ 3A, 9В ⎓ 3A, 12В ⎓ 2,5A, 20В ⎓ 1,5A (макс. 30 Вт)</li>
-<li><strong>Комбінації виходів:</strong>
-<ul>
-<li><strong>USB-C1 + USB-C2/C3/C4:</strong> 65Вт + 35Вт</li>
-<li><strong>USB-A1 + USB-A2/A3/A4:</strong> 30Вт + 30Вт</li>
-<li><strong>USB-C1 + USB-A2/A3/A4:</strong> 65Вт + 30Вт</li>
-<li><strong>USB-C1 + USB-C2 + USB-C3:</strong> 45Вт + 35Вт + 20Вт</li>
-<li><strong>USB-A1 + USB-A2 + USB-A3:</strong> 30Вт + 30Вт + 30Вт</li>
-<li><strong>USB-C1 + USB-C2 + USB-C3 + USB-C4:</strong> 35Вт + 25Вт + 20Вт + 20Вт</li>
-<li><strong>USB-A1 + USB-A2 + USB-A3 + USB-A4:</strong> 30Вт + 30Вт + 18Вт + 18Вт</li>
-<li><strong>Загальна вихідна потужність USB:</strong> 100 Вт (макс.)</li>
-</ul>
-</li>
-</ul>
-<p><strong>Додаткова інформація:</strong></p>
-<ul>
-<li>Довжина кабеля: 2 м</li>
-<li>Розмір пристрою: 107x107x114 мм</li>
-<li>Корпус: Виконаний з пластику PC + ABS із додаванням вогнетривких матеріалів для підвищення безпеки.</li>
-</ul>
-</div>
-<h2>Доставка і оплата</h2>
-<p><strong>Доставка</strong></p>
-<p>Ми доставляємо товари по всій Україні за допомогою служби доставки "Нова Пошта".</p>
-<ul>
-<li>На відділення або поштомат &laquo;Нової Пошти&raquo; по Україні ( <span>Безкоштовна доставка при замовленні від 999 грн</span>. )</li>
-</ul>
-<ul>
-<li>Адресна доставка кур'єром &laquo;Нової Пошти&raquo;.</li>
-</ul>
-<p><strong>Оплата</strong></p>
-<p>Ви можете обрати один з декількох способів оплати:</p>
-<ul>
-<li>Онлайн оплата банківською картою;</li>
-<li>Готівкою чи картою при отриманні.</li>
-</ul>
-<p><strong>Важливо!&nbsp;</strong>Переказ коштів через "Нову Пошту" є платною послугою. Комісія складає &ndash; 2% +20 грн від вартості товару.</p>]]></description><categoryId>949492</categoryId>
-<currencyId>UAH</currencyId>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-1.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-2.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-3.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-4.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-5.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-6.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-7.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-8.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-9.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-10.jpg</picture>
-<picture>https://bonocase.com.ua/Media/shop-28442/_imports/Media/shop-28442/merezheviy-zaryadniy-pristriy-armorstandart-resolute-power-arp--544-100w-gan-2m-black-arm73177-11.jpg</picture>
-<picture>https://bonocase.com.uahttps://youtu.be/CyBOKyrHM7s?si=-dmdfRPoHqVp0NMh</picture>
-<vendor>ArmorStandart</vendor>
-<price>2999</price><param name="Артикул">73177</param></offer><offer id="14382046" available="true"><name>Pop socket  пластиковий круглий White ArmorStandart 66423</name><quantity_in_stock>5</quantity_in_stock>
+<currencies><currency id="UAH" rate="1.00" /><currency id="USD" rate="28.000000" /></currencies><categories><category id="924818">Захисне скло</category><category id="924819" parentId="924818">Захисне скло для телефонів</category><category id="924821" parentId="924818">Захисне скло для планшетів</category><category id="924822" parentId="924818">Захисне скло для смарт-годинників</category><category id="932882">Гідрогелева плівка</category><category id="932883">Чохли</category><category id="932884">Повербанк</category><category id="932885">Зарядні пристрої</category><category id="939405" parentId="932883">Чохли для телефонів</category><category id="939406" parentId="932883">Чохли для планшетів</category><category id="939407" parentId="932883">Чохли для навушників</category><category id="939408" parentId="932883">Чохли та сумки для ноутбуків</category><category id="939409" parentId="924819">Захисне скло для iPhone</category><category id="939618">Догляд за екраном</category><category id="947459" parentId="947522">Гідрогелева плівка для iPhone</category><category id="947522" parentId="932882">Гідрогелева плівка на телефон</category><category id="949492" parentId="932885">Мережеві зарядні пристрої</category><category id="950822" parentId="924821">Захисне скло для Apple iPad</category><category id="950823" parentId="924822">Захисне скло для Apple Watch</category><category id="961647" parentId="939405">Чохли на iPhone</category><category id="961648" parentId="939406">Чохли для iPad</category><category id="961649" parentId="939408">Чохли для MacBook</category><category id="961663">Кабелі та адаптери</category><category id="961664" parentId="961663">Кабелі</category><category id="961665" parentId="961663">USB-хаб</category><category id="961666">Тримачі та підставки</category><category id="961668" parentId="961666">Підставка для ноутбука</category></categories><offers><offer id="14382046" available="true"><name>Pop socket  пластиковий круглий White ArmorStandart 66423</name><quantity_in_stock>5</quantity_in_stock>
 <description><![CDATA[<p><strong></strong><strong>ArmorStandart Popsocket </strong>– це пластиковий тримач для смартфона, який кріпиться на задню панель пристрою за допомогою липучки. Прекрасно підійде для тих, хто любить робити селфі, дивитися фільми на смартфоні та пити капучіно.</p><p><strong>Попсокет Armorstandart</strong> має компактні розміри і дуже простий в установці.</p><p><strong>Переваги:</strong></p><ul><li>Компактний та легкий</li><li>Відмінна підставка для перегляду відео</li><li>Помічник для любителів селфі</li></ul>]]></description><categoryId>961666</categoryId>
 <currencyId>UAH</currencyId>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/28388/1/original.jpg</picture>
@@ -11825,7 +11747,7 @@ ArmorStandart ARM01 13.3" ідеально підходить для тих, х�
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/39418/2/original.jpg</picture>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/39418/3/original.jpg</picture>
 <vendor>ArmorStandart</vendor>
-<price>299</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">AirPods</param><param name="Совместимая модель">Pro 3</param><param name="Список совместимых устройств товара">Apple AirPods Pro 3</param><param name="EAN">2377700883058</param><param name="Артикул">88305</param></offer><offer id="14387855" available="true"><name>Чохол  Air для Apple Airpods Pro 3 Pink ArmorStandart 88306</name><quantity_in_stock>5</quantity_in_stock>
+<price>299</price><param name="EAN">2377700883058</param><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">AirPods</param><param name="Совместимая модель">Pro 3</param><param name="Список совместимых устройств товара">Apple AirPods Pro 3</param><param name="Артикул">88305</param></offer><offer id="14387855" available="true"><name>Чохол  Air для Apple Airpods Pro 3 Pink ArmorStandart 88306</name><quantity_in_stock>5</quantity_in_stock>
 <description><![CDATA[<p><strong></strong><strong>Чохол ArmorStandart Air для Apple Airpods Pro 3</strong> – це практичний аксесуар, що забезпечує надійний захист ваших навушників від подряпин, пилу та ударів. Виготовлений із високоякісного термополіуретану (TPU), він відзначається міцністю та гнучкістю, що сприяє довговічному використанню.</p><p>Завдяки точним вирізам чохол не заважає доступу до зарядного порту, а його тонка конструкція не збільшує габарити футляра. Поверхня матеріалу приємна на дотик, запобігає ковзанню в руці та не збирає відбитки пальців.</p><p>До комплекту входить карабін, що дозволяє зручно закріпити футляр на сумці, рюкзаку чи поясі, забезпечуючи його надійне транспортування.</p><p><strong>Особливості:</strong></p><ul><li>Матеріал: міцний і гнучкий TPU</li><li>Захист від подряпин, пилу та ударів</li><li>Брендований карабін для зручного кріплення</li><li>Точні вирізи для легкого доступу до роз'ємів</li></ul>]]></description><categoryId>939407</categoryId>
 <currencyId>UAH</currencyId>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/39419/1/original.jpg</picture>
