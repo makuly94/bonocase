@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><yml_catalog date="2026-12-29 18:35"><shop><name>bonocase</name>
+<?xml version="1.0" encoding="utf-8"?><yml_catalog date="2026-12-30 00:12"><shop><name>bonocase</name>
 <company />
 <url>https://bonocase.com.ua</url>
 <currencies><currency id="UAH" rate="1.00" /><currency id="USD" rate="28.000000" /></currencies><categories><category id="924818">Захисне скло</category><category id="924819" parentId="924818">Захисне скло для телефонів</category><category id="924821" parentId="924818">Захисне скло для планшетів</category><category id="924822" parentId="924818">Захисне скло для смарт-годинників</category><category id="932882">Гідрогелева плівка</category><category id="932883">Чохли</category><category id="932884">Повербанк</category><category id="932885">Зарядні пристрої</category><category id="939405" parentId="932883">Чохли для телефонів</category><category id="939406" parentId="932883">Чохли для планшетів</category><category id="939407" parentId="932883">Чохли для навушників</category><category id="939408" parentId="932883">Чохли та сумки для ноутбуків</category><category id="939409" parentId="924819">Захисне скло для iPhone</category><category id="939618">Догляд за екраном</category><category id="947459" parentId="947522">Гідрогелева плівка для iPhone</category><category id="947522" parentId="932882">Гідрогелева плівка на телефон</category><category id="949492" parentId="932885">Мережеві зарядні пристрої</category><category id="950822" parentId="924821">Захисне скло для Apple iPad</category><category id="950823" parentId="924822">Захисне скло для Apple Watch</category><category id="961647" parentId="939405">Чохли на iPhone</category><category id="961648" parentId="939406">Чохли для iPad</category><category id="961649" parentId="939408">Чохли для MacBook</category><category id="961663">Кабелі та адаптери</category><category id="961664" parentId="961663">Кабелі</category><category id="961665" parentId="961663">USB-хаб</category><category id="961666">Тримачі та підставки</category><category id="961668" parentId="961666">Підставка для ноутбука</category></categories><offers><offer id="14382046" available="true"><name>Pop socket  пластиковий круглий White ArmorStandart 66423</name><quantity_in_stock>5</quantity_in_stock>
@@ -19278,7 +19278,7 @@ USB-A
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/21065/4/original.jpg</picture>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/21065/5/original.jpg</picture>
 <vendor>ArmorStandart</vendor>
-<price>239</price><param name="Список сумісних пристроїв товару">Samsung Galaxy A32 4G (A325); Samsung Galaxy M32 (M325); Samsung Galaxy A22 4G (A225)</param><param name="Модель">A22 4G (A225); A32 4G (A325); M32 (M325)</param><param name="Сумісна серія">Galaxy</param><param name="Бренд пристрою">Samsung</param><param name="Артикул">57970</param></offer><offer id="14385639" available="true"><name>Захисне скло  Icon для Samsung A33 5G (A336) ArmorStandart 60922</name><quantity_in_stock>5</quantity_in_stock>
+<price>239</price><param name="Список сумісних пристроїв товару">Samsung Galaxy A32 4G (A325); Samsung Galaxy M32 (M325); Samsung Galaxy A22 4G (A225)</param><param name="Модель">A22 4G (A225); A32 4G (A325); M32 (M325)</param><param name="Сумісна серія">Galaxy</param><param name="Бренд пристрою">Samsung</param><param name="Артикул">57970</param></offer><offer id="14385639" available="false"><name>Захисне скло  Icon для Samsung A33 5G (A336) ArmorStandart 60922</name><quantity_in_stock>0</quantity_in_stock>
 <description><![CDATA[<p><strong>Захисне скло Armorstandart Icon Series</strong> — це новий неймовірний рівень захисту дисплеїв смартфонів.
  У виробництві використовується інноваційне загартоване скло, яке проходить спеціальну обробку упродовж кількох годин для досягнення максимальної міцності й гладкості поверхні.
  Завдяки цьому вдалося досягти ідеальної прозорості захисного покриття без спотворень зображення, а також найкращого захисту від тріщин і подряпин.
@@ -20322,7 +20322,7 @@ USB-A
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/38176/4/original.jpg</picture>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/38176/5/original.jpg</picture>
 <vendor>ArmorStandart</vendor>
-<price>399</price><param name="Артикул">85413</param></offer><offer id="14385690" available="false"><name>Захисне скло  Icon для Xiaomi Redmi 17 4G ArmorStandart 90927</name><quantity_in_stock>0</quantity_in_stock>
+<price>399</price><param name="Артикул">85413</param></offer><offer id="14385690" available="true"><name>Захисне скло  Icon для Xiaomi Redmi 17 4G ArmorStandart 90927</name><quantity_in_stock>5</quantity_in_stock>
 <description><![CDATA[<p><strong>Захисне скло Armorstandart Icon Series</strong> — це новий неймовірний рівень захисту дисплеїв смартфонів.
  У виробництві використовується інноваційне загартоване скло, яке проходить спеціальну обробку упродовж кількох годин для досягнення максимальної міцності й гладкості поверхні.
  Завдяки цьому вдалося досягти ідеальної прозорості захисного покриття без спотворень зображення, а також найкращого захисту від тріщин і подряпин.
@@ -23998,7 +23998,7 @@ USB-A
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/25195/6/original.jpg</picture>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/25195/7/original.jpg</picture>
 <vendor>ArmorStandart</vendor>
-<price>199</price><param name="Список сумісних пристроїв товару">Samsung Galaxy A53 5G (A536)</param><param name="Модель">A53 5G (A536)</param><param name="Сумісна серія">Galaxy</param><param name="Бренд пристрою">Samsung</param><param name="Артикул">60939</param></offer><offer id="14385926" available="true"><name>Захисне скло  Pro для Samsung A55 5G (A556) ArmorStandart 74348</name><quantity_in_stock>5</quantity_in_stock>
+<price>199</price><param name="Список сумісних пристроїв товару">Samsung Galaxy A53 5G (A536)</param><param name="Модель">A53 5G (A536)</param><param name="Сумісна серія">Galaxy</param><param name="Бренд пристрою">Samsung</param><param name="Артикул">60939</param></offer><offer id="14385926" available="false"><name>Захисне скло  Pro для Samsung A55 5G (A556) ArmorStandart 74348</name><quantity_in_stock>0</quantity_in_stock>
 <description><![CDATA[<p><strong>Захисне скло Armorstandart Pro Series </strong>- це абсолютно новий рівень захисту дисплея смартфона. У виробництві використовується матеріал Japenese Asahi Glass, який проходить загартування впродовж 4 годин. Це забезпечує ідеальну прозорість захисного покриття без спотворень зображення, а також потужний захист від тріщин і подряпин.</p>
 <p>Скло ніяк не впливає на чуйність тачскрина. У ньому міститься спеціальний матеріал, що перешкоджає появі відколів.</p>
 <p><strong>Верхня частина</strong> скла містить покращене олеофобне й гідрофобне покриття. Під час використання скла це забезпечує природні тактильні відчуття - пальці легко ковзають по поверхні. Водночас зображення відбивається з автентичною яскравістю й чіткістю без спотворень.</p>
@@ -34816,7 +34816,7 @@ ArmorStandart ARM01 13.3" ідеально підходить для тих, х�
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/40252/5/original.jpg</picture>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/40252/6/original.jpg</picture>
 <vendor>ArmorStandart</vendor>
-<price>239</price><param name="Список сумісних пристроїв товару">Samsung Galaxy S26 Plus 5G</param><param name="Сумісна серія">Galaxy</param><param name="Модель">S26 Plus 5G</param><param name="Бренд пристрою">Samsung</param><param name="Артикул">89440</param></offer><offer id="14387734" available="true"><name>Чохол  Air Force для Samsung S26 Ultra 5G Camera cover Clear ArmorStandart 88755</name><quantity_in_stock>5</quantity_in_stock>
+<price>239</price><param name="Список сумісних пристроїв товару">Samsung Galaxy S26 Plus 5G</param><param name="Сумісна серія">Galaxy</param><param name="Модель">S26 Plus 5G</param><param name="Бренд пристрою">Samsung</param><param name="Артикул">89440</param></offer><offer id="14387734" available="false"><name>Чохол  Air Force для Samsung S26 Ultra 5G Camera cover Clear ArmorStandart 88755</name><quantity_in_stock>0</quantity_in_stock>
 <description><![CDATA[<p><strong>Чохол ArmorStandart Air Force</strong> - це прозорий захисний аксесуар, який виготовлений із високоякісного термопластичного поліуретану (TPU), що забезпечує надійний захист вашого смартфона. Завдяки своїй тонкій конструкції, панель не додає зайвого об'єму вашому пристрою, дозволяючи зберегти його зручність у використанні.</p>
 <p>Цей чохол має точні вирізи для всіх портів та камер, а кнопки дублюються на чохлі, що дозволяє легко користуватися всіма функціями гаджета без необхідності знімати чохол. Його прозорість забезпечує можливість демонструвати оригінальний дизайн вашого пристрою.</p>
 <p><strong>Чохол ArmorStandart Air Force</strong> сумісний з більшістю захисних плівок і склом, що дозволяє додатково захистити екран від подряпин і тріщин. Бортик навколо дисплею підвищує ступінь захисту від пошкоджень, піднімаючи краї чохла над екраном і запобігаючи прямому контакту з поверхнями при падіннях або ковзанні.</p>
@@ -45085,7 +45085,7 @@ ArmorStandart ARM01 13.3" ідеально підходить для тих, х�
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/38789/9/original.jpg</picture>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/38789/10/original.jpg</picture>
 <vendor>ArmorStandart</vendor>
-<price>899</price><param name="Список сумісних пристроїв товару">Apple iPhone 17 Pro Max</param><param name="Сумісна серія">iPhone</param><param name="Модель">17 Pro Max</param><param name="Бренд пристрою">Apple</param><param name="Артикул">87085</param></offer><offer id="14389308" available="true"><name>Чохол  ICON2 MagCase для Apple iPhone 17 Pro Max Midnight Blue ArmorStandart 86681</name><quantity_in_stock>5</quantity_in_stock>
+<price>899</price><param name="Список сумісних пристроїв товару">Apple iPhone 17 Pro Max</param><param name="Сумісна серія">iPhone</param><param name="Модель">17 Pro Max</param><param name="Бренд пристрою">Apple</param><param name="Артикул">87085</param></offer><offer id="14389308" available="false"><name>Чохол  ICON2 MagCase для Apple iPhone 17 Pro Max Midnight Blue ArmorStandart 86681</name><quantity_in_stock>0</quantity_in_stock>
 <description><![CDATA[<p><b>Чохол ICON Case для Apple iPhone</b> - це високоякісний аксесуар, створений для надання надійного захисту вашому смартфону, додаючи при цьому стильний зовнішній вигляд. Завдяки інноваційним матеріалам та функціональному дизайну, цей чохол відмінно поєднує в собі зовнішній естетичний вигляд і захисні властивості.</p>
 <p><strong>Матеріали високої якості</strong> Чохол виготовлений з використанням преміальних матеріалів, таких як Liquid silicone з Soft Touch покриттям. Це надає чохлу м'якість і приємний на дотик вигляд, що забезпечує комфортне тримання вашого iPhone в руці.</p>
 <p><strong>Надійний захист</strong>: Внутрішня м'яка підкладка з преміальної мікрофібри надійно захищає ваш гаджет від подряпин, бруду та пилу. Ребра жорсткості та виступаючі борти над дисплеєм і задньою камерою додають додаткової захисної функціональності, гарантуючи, що ваш телефон буде захищений з усіх боків.</p>
@@ -312703,7 +312703,7 @@ USB-C</strong>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/30102/5/original.jpg</picture>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/30102/6/original.jpg</picture>
 <vendor>ArmorStandart</vendor>
-<price>699</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">15</param><param name="Список совместимых устройств товара">Apple iPhone 15</param><param name="EAN">2377700693480</param><param name="Артикул">69348</param></offer><offer id="14410371" available="true"><name>Чохол-книжка  G-Case для OPPO A6 4G / A6K 4G / A6S 4G / A6X 4G Black (ARM) ArmorStandart 90305</name><quantity_in_stock>5</quantity_in_stock>
+<price>699</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">15</param><param name="Список совместимых устройств товара">Apple iPhone 15</param><param name="EAN">2377700693480</param><param name="Артикул">69348</param></offer><offer id="14410371" available="false"><name>Чохол-книжка  G-Case для OPPO A6 4G / A6K 4G / A6S 4G / A6X 4G Black (ARM) ArmorStandart 90305</name><quantity_in_stock>0</quantity_in_stock>
 <description><![CDATA[<p><strong>Чохол-книжка G-Case з магнітною застібкою</strong> &amp;mdash; це стильний аксесуар, а також прекрасний захист для вашого смартфона. Він надійно захищає смартфон від подряпин, падінь та інших різних ушкоджень.</p>
 <p><strong>Магнітна застібка</strong> щільно фіксує верхню частину чохла, на якій розташовується металева накладка &amp;mdash; завдяки цьому мобільний пристрій завжди захищений від небажаного потрапляння бруду, вологи та пилу.</p>
 <p><strong>Смартфон утримується в щільній і гнучкій силіконовій капсулі</strong>, яка захистить його у разі падіння, а також допоможе зберегти гарний зовнішній вигляд &amp;mdash; на корпусі пристрою не залишиться подряпин та інших слідів експлуатації.</p>
@@ -316175,7 +316175,210 @@ USB-C</strong>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/38477/11/original.jpg</picture>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/38477/12/original.jpg</picture>
 <vendor>ArmorStandart</vendor>
-<price>549</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">17 Pro, 17 Pro Max</param><param name="Список совместимых устройств товара">Apple iPhone 17 Pro; Apple iPhone 17 Pro Max</param><param name="EAN">2377700864408</param><param name="Артикул">86440</param></offer><offer id="14410940" available="true"><name>Чохол  Clear Magsafe для Apple iPhone 13 Transparent (ARM) ArmorStandart 68050</name><quantity_in_stock>5</quantity_in_stock>
+<price>549</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">17 Pro, 17 Pro Max</param><param name="Список совместимых устройств товара">Apple iPhone 17 Pro; Apple iPhone 17 Pro Max</param><param name="EAN">2377700864408</param><param name="Артикул">86440</param></offer><offer id="14410829" available="true"><name>Захисне скло  Pro для Samsung A24 4G (A245) (ARM) ArmorStandart 66209</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>Захисне скло Armorstandart Pro Series </strong>- це абсолютно новий рівень захисту дисплея смартфона. У виробництві використовується матеріал Japenese Asahi Glass, який проходить загартування впродовж 4 годин. Це забезпечує ідеальну прозорість захисного покриття без спотворень зображення, а також потужний захист від тріщин і подряпин.</p>
+<p>Скло ніяк не впливає на чуйність тачскрина. У ньому міститься спеціальний матеріал, що перешкоджає появі відколів.</p>
+<p><strong>Верхня частина</strong> скла містить покращене олеофобне й гідрофобне покриття. Під час використання скла це забезпечує природні тактильні відчуття - пальці легко ковзають по поверхні. Водночас зображення відбивається з автентичною яскравістю й чіткістю без спотворень.</p>
+<p><strong>Задня частина</strong> по всій площі покрита клейовою основою нового покоління. Завдяки цьому досягається повний брак пухирців і можливість переклеювання скла в разі первісного нерівного встановлення.</p>
+<p><strong>Захисне скло Armorstandart Pro Series</strong> має оптимальні габарити та товщину на 0,3 мм. Передбачено вирізи під усі датчики, камери та роз'єми.</p>
+<p>До комплекту входить усе потрібне для швидкого та комфортного встановлення.</p>
+<p><strong>Особливості:</strong></p>
+<ul>
+<li>Матеріал Japanese Asashi Glass з 4-годинним загартуванням</li>
+<li>Ідеальна чуйність тачскрина</li>
+<li>Абсолютна прозорість і чіткість зображення</li>
+<li>Покращене олеофобне й гідрофобне покриття</li>
+<li>Клейова основа нового покоління</li>
+<li>Оптимальні габарити та товщина</li>
+<li>Вирізи під усі датчики, камери та роз'єми</li>
+</ul> ]]></description><categoryId>924819</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/29271/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/29271/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/29271/3/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/29271/4/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/29271/5/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/29271/6/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/29271/7/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>349</price><param name="Совместимый бренд">Samsung</param><param name="Совместимая серия">Galaxy</param><param name="Совместимая модель">A24 4G (A245)</param><param name="Список совместимых устройств товара">Samsung Galaxy A24 4G (A245)</param><param name="EAN">2377700662097</param><param name="Артикул">66209</param></offer><offer id="14410831" available="true"><name>Чохол  Uniq Magsafe для Apple iPhone 14 Black (ARM) ArmorStandart 75269</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><span><strong>Чохол ArmorStandart Uniq Magsafe для Apple iPhone</strong> &amp;ndash; це інноваційний аксесуар, розроблений для забезпечення максимального захисту та функціональності вашого смартфона. Виготовлений із поєднання високоякісних матеріалів &amp;ndash; PC (полікарбонат) та TPU (термопластичний поліуретан), ця панель забезпечує ідеальний баланс між міцністю та гнучкістю, гарантуючи, що ваш iPhone буде захищений від ударів, падінь та подряпин.</span></p>
+<p><span><strong>Сумісність з бездротовою зарядкою та аксесуарами Magsafe</strong> <br>ArmorStandart Uniq Magsafe повністю сумісний із системою Magsafe від Apple, що дозволяє використовувати всі Magsafe-аксесуари, такі як зарядні пристрої та магнітні тримачі. Також підтримується бездротова зарядка, що забезпечує зручність у використанніівиключає необхідність знімати чохол.</span></p>
+<p><span><strong>Прозора матова стінка</strong><br>Панель має прозору матову стінку, яка не тільки дозволяє демонструвати оригінальний дизайн вашого iPhone, але й забезпечує стійкість до подряпин. Матова поверхня додає чохлу стильного вигляду та запобігає ковзанню в руках.</span></p>
+<p><span><strong>Захист камери</strong><br>Спеціальнавиступаючарамка навколо основної задньої камери забезпечує додатковий захист від подряпин та пошкоджень, гарантуючи, що ваша камера залишатиметься в ідеальному стані навіть при активному використанні смартфона.</span></p>
+<p><span><strong>Точні вирізи та функціональні кнопки</strong> <br>Панель Uniq Magsafe має точні вирізи для всіх портів, динаміків та мікрофонів, що дозволяє зручно користуватися всіма функціями iPhone без необхідності знімати чохол. Кнопки блокування та регулювання гучності зроблені акцентними, що забезпечує їх легку ідентифікацію та зручність у натисканні.</span></p>
+<p><strong>Особливості:</strong></p>
+<ul>
+<li><span> Сумісність з бездротовою зарядкоюта аксесуарами Magsafe </span></li>
+<li><span>Прозора матова стінка для демонстрації дизайну iPhone</span></li>
+<li><span>Захист камери завдяки виступаючій рамці</span></li>
+<li><span>Точні вирізи для портів і функціональні акцентні кнопки</span></li>
+<li><span> Оптимальний дизайн та високоякісні матеріали</span></li>
+</ul>
+<p><span><strong>Uniq Magsafe</strong> &amp;ndash; це чудовий вибір для тих, хто шукає надійний захисний чохол для свого iPhone, поєднуючи стиль, захист та функціональність в одному аксесуарі.</span></p> ]]></description><categoryId>961647</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33213/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33213/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33213/3/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33213/4/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33213/5/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33213/6/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>749</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">14</param><param name="Список совместимых устройств товара">Apple iPhone 14</param><param name="EAN">2377700752699</param><param name="Артикул">75269</param></offer><offer id="14410832" available="true"><name>Чохол  Uniq Magsafe для Apple iPhone 14 Pro Black (ARM) ArmorStandart 75271</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><span><strong>Чохол ArmorStandart Uniq Magsafe для Apple iPhone</strong> &amp;ndash; це інноваційний аксесуар, розроблений для забезпечення максимального захисту та функціональності вашого смартфона. Виготовлений із поєднання високоякісних матеріалів &amp;ndash; PC (полікарбонат) та TPU (термопластичний поліуретан), ця панель забезпечує ідеальний баланс між міцністю та гнучкістю, гарантуючи, що ваш iPhone буде захищений від ударів, падінь та подряпин.</span></p>
+<p><span><strong>Сумісність з бездротовою зарядкою та аксесуарами Magsafe</strong> <br>ArmorStandart Uniq Magsafe повністю сумісний із системою Magsafe від Apple, що дозволяє використовувати всі Magsafe-аксесуари, такі як зарядні пристрої та магнітні тримачі. Також підтримується бездротова зарядка, що забезпечує зручність у використанніівиключає необхідність знімати чохол.</span></p>
+<p><span><strong>Прозора матова стінка</strong><br>Панель має прозору матову стінку, яка не тільки дозволяє демонструвати оригінальний дизайн вашого iPhone, але й забезпечує стійкість до подряпин. Матова поверхня додає чохлу стильного вигляду та запобігає ковзанню в руках.</span></p>
+<p><span><strong>Захист камери</strong><br>Спеціальнавиступаючарамка навколо основної задньої камери забезпечує додатковий захист від подряпин та пошкоджень, гарантуючи, що ваша камера залишатиметься в ідеальному стані навіть при активному використанні смартфона.</span></p>
+<p><span><strong>Точні вирізи та функціональні кнопки</strong> <br>Панель Uniq Magsafe має точні вирізи для всіх портів, динаміків та мікрофонів, що дозволяє зручно користуватися всіма функціями iPhone без необхідності знімати чохол. Кнопки блокування та регулювання гучності зроблені акцентними, що забезпечує їх легку ідентифікацію та зручність у натисканні.</span></p>
+<p><strong>Особливості:</strong></p>
+<ul>
+<li><span> Сумісність з бездротовою зарядкоюта аксесуарами Magsafe </span></li>
+<li><span>Прозора матова стінка для демонстрації дизайну iPhone</span></li>
+<li><span>Захист камери завдяки виступаючій рамці</span></li>
+<li><span>Точні вирізи для портів і функціональні акцентні кнопки</span></li>
+<li><span> Оптимальний дизайн та високоякісні матеріали</span></li>
+</ul>
+<p><span><strong>Uniq Magsafe</strong> &amp;ndash; це чудовий вибір для тих, хто шукає надійний захисний чохол для свого iPhone, поєднуючи стиль, захист та функціональність в одному аксесуарі.</span></p> ]]></description><categoryId>961647</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33189/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33189/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33189/3/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33189/4/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33189/5/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33189/6/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>749</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">14 Pro</param><param name="Список совместимых устройств товара">Apple iPhone 14 Pro</param><param name="EAN">2377700752712</param><param name="Артикул">75271</param></offer><offer id="14410833" available="true"><name>Чохол  Uniq MagSafe для Apple iPhone 16 Pro Black (ARM) ArmorStandart 79505</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><span><strong>Чохол ArmorStandart Uniq Magsafe для Apple iPhone</strong> &amp;ndash; це інноваційний аксесуар, розроблений для забезпечення максимального захисту та функціональності вашого смартфона. Виготовлений із поєднання високоякісних матеріалів &amp;ndash; PC (полікарбонат) та TPU (термопластичний поліуретан), ця панель забезпечує ідеальний баланс між міцністю та гнучкістю, гарантуючи, що ваш iPhone буде захищений від ударів, падінь та подряпин.</span></p>
+<p><span><strong>Сумісність з бездротовою зарядкою та аксесуарами Magsafe</strong> <br>ArmorStandart Uniq Magsafe повністю сумісний із системою Magsafe від Apple, що дозволяє використовувати всі Magsafe-аксесуари, такі як зарядні пристрої та магнітні тримачі. Також підтримується бездротова зарядка, що забезпечує зручність у використанніівиключає необхідність знімати чохол.</span></p>
+<p><span><strong>Прозора матова стінка</strong><br>Панель має прозору матову стінку, яка не тільки дозволяє демонструвати оригінальний дизайн вашого iPhone, але й забезпечує стійкість до подряпин. Матова поверхня додає чохлу стильного вигляду та запобігає ковзанню в руках.</span></p>
+<p><span><strong>Захист камери</strong><br>Спеціальнавиступаючарамка навколо основної задньої камери забезпечує додатковий захист від подряпин та пошкоджень, гарантуючи, що ваша камера залишатиметься в ідеальному стані навіть при активному використанні смартфона.</span></p>
+<p><span><strong>Точні вирізи та функціональні кнопки</strong> <br>Панель Uniq Magsafe має точні вирізи для всіх портів, динаміків та мікрофонів, що дозволяє зручно користуватися всіма функціями iPhone без необхідності знімати чохол. Кнопки блокування та регулювання гучності зроблені акцентними, що забезпечує їх легку ідентифікацію та зручність у натисканні.</span></p>
+<p><strong>Особливості:</strong></p>
+<ul>
+<li><span> Сумісність з бездротовою зарядкоюта аксесуарами Magsafe </span></li>
+<li><span>Прозора матова стінка для демонстрації дизайну iPhone</span></li>
+<li><span>Захист камери завдяки виступаючій рамці</span></li>
+<li><span>Точні вирізи для портів і функціональні акцентні кнопки</span></li>
+<li><span> Оптимальний дизайн та високоякісні матеріали</span></li>
+</ul>
+<p><span><strong>Uniq Magsafe</strong> &amp;ndash; це чудовий вибір для тих, хто шукає надійний захисний чохол для свого iPhone, поєднуючи стиль, захист та функціональність в одному аксесуарі.</span></p> ]]></description><categoryId>961647</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/35154/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/35154/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/35154/3/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/35154/4/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/35154/5/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/35154/6/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>749</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">16 Pro</param><param name="Список совместимых устройств товара">Apple iPhone 16 Pro</param><param name="EAN">2377700795054</param><param name="Артикул">79505</param></offer><offer id="14410834" available="true"><name>Чохол  Unit MagSafe для Apple iPhone 15 Pro Black (ARM) ArmorStandart 69353</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><b>Панель ArmorStandart Unit MagCase для Apple iPhone</b> являє собою стильний і захисний чохол, який поєднує в собі сучасні тренди та надійний захист для вашого смартфона. Цей чохол також має функцію MagCase.</p>
+<p><b>Лаконічний дизайн</b> <br>Чохол має прозору задню стінку, яка дозволяє зберегти видимість зовнішнього вигляду вашого смартфона та його логотипу. Панель також має достатню жорсткість для забезпечення захисту вашого смартфона від пошкоджень.</p>
+<p><b>Захист на 360</b> <br>Рамка чохла виконана в яскравому кольорі, що додає оригінальності та стилю вашому гаджету. Також є рамка на задню камеру, яка служить додатковим захистом.</p>
+<p><b>Матеріали високої якості</b> <br>Чохол виготовлений з високоякісних матеріалів, що гарантує його довговічність і тривалий термін експлуатації. Він має всі необхідні вирізи і точне розташування кнопок, що дозволяє використовувати смартфон без будь-яких обмежень.</p>
+<p><b>Функція MagCase</b> <br>Завдяки функції MagCase, чохол ArmorStandart Unit забезпечує магнітне прилягання та точне вирівнювання з аксесуарами, які підтримують технологію MagCase. Ви зможете легко прикріпити різні аксесуари, такі як бездротові зарядні пристрої та магнітні тримачі, до вашого гаджета без необхідності використовувати додаткові кріплення.</p>
+<p><b>Додатковий захист чохла</b> <br>Крім цього, на чохлі присутня захисна плівка, яка захищає його під час транспортування. Перед використанням чохла необхідно зняти цю плівку.</p>
+<p><span>Панель ArmorStandart Unit для Apple iPhone пропонує елегантне поєднання сучасного дизайну, надійного захисту та зручності використання функції MagCase, що робить його чудовим аксесуаром для вашого смартфона. </span></p>
+<p><span><b>Особливості:</b></span></p>
+<ul>
+<li><span>Лаконічний дизайн</span></li>
+<li><span>Захист на 360</span></li>
+<li><span>Матеріали високої якості</span></li>
+<li><span>Функція MagCase</span></li>
+<li><span>Додатковий захист чохла</span></li>
+</ul>
+<p></p> ]]></description><categoryId>961647</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/30105/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/30105/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/30105/3/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/30105/4/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/30105/5/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/30105/6/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>699</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">15 Pro</param><param name="Список совместимых устройств товара">Apple iPhone 15 Pro</param><param name="EAN">2377700693534</param><param name="Артикул">69353</param></offer><offer id="14410842" available="true"><name>Чохол  Matte Slim Fit для Apple iPhone 16 Camera cover (ARM) ArmorStandart 78493</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>Чохол ArmorStandart Matte Slim Fit</strong> - це базовий захисний чохол для смартфона, який поєднує в собі простоту та ефективний захист. Виготовлений із термопластичного поліуретану (TPU), він забезпечує надійний захист вашого пристрою від подряпин, потертостей і ударів, зберігаючи його компактність і легкість.</p>
+<p>Тонкий дизайн чохла не додає зайвого об'єму вашому смартфону, але при цьому забезпечує ефективний захист у разі падінь та ударів. Всі функціональні вирізи та кнопки пристрою доступні без обмежень, що дозволяє зручно користуватися вашим смартфоном у будь-який час.</p>
+<p>Чохол сумісний із більшістю захисних плівок та склом, що дозволяє додатково захистити екран від подряпин і тріщин. Присутній захисний бортик навколо дисплея додає додатковий шар захисту, захищаючи його від пошкоджень при падінні чи зіткненні з різними поверхнями.</p>
+<p><strong>Особливості:</strong></p>
+<ul>
+<li><strong>Ефективний захист:</strong> Забезпечує надійний захист від подряпин, потертостей і ударів.</li>
+<li><strong>Тонкий дизайн:</strong> Не додає зайвого об'єму смартфона.</li>
+<li><strong>Повний доступ до всіх функціональних вирізів та кнопок:</strong> Зручне користування пристроєм.</li>
+<li><strong>Сумісність із захисними аксесуарами:</strong> Можна поєднувати з більшістю захисних плівок та склом.</li>
+<li><strong>Захисний бортик навколо дисплея:</strong> Додатковий захист екрана від пошкоджень.</li>
+</ul>
+<p><strong>Чохол ArmorStandart Matte Slim Fit</strong> - це надійний і простий спосіб забезпечити захист смартфона від щоденних пошкоджень. З його тонким дизайном, повним доступом до всіх функціональних елементів та можливістю поєднання з іншими захисними аксесуарами, він стане ідеальним вибором для тих, хто шукає простий і ефективний захист для свого пристрою.</p> ]]></description><categoryId>961647</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/34910/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/34910/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/34910/3/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/34910/4/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/34910/5/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>229</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">16</param><param name="Список совместимых устройств товара">Apple iPhone 16</param><param name="EAN">2377700784935</param><param name="Артикул">78493</param></offer><offer id="14410849" available="true"><name>Чохол  Clear Hybrid MagCase для Apple iPhone 18 Pro / 17 Pro Gardenia (ARM) ArmorStandart 91744</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>Чохол ArmorStandart Clear Hybrid MagCase</strong> розроблений для користувачів, які хочуть зберегти оригінальний вигляд Apple iPhone, не зменшуючи рівень захисту. Прозора конструкція підкреслює дизайн смартфона, а комбінована будова корпусу допомагає ефективно протистояти механічним впливам.</p>
+<p><strong>Комбінована конструкція з полікарбонату та TPU</strong><br>Основу чохла складає жорстка задня панель із полікарбонату, стійка до появи подряпин і помутніння. Бічна рамка виготовлена з термополіуретану Bayer, який має підвищену стійкість до пожовтіння та довше зберігає свої властивості. Еластичний матеріал щільно охоплює корпус смартфона, а посилені кути допомагають поглинати частину енергії удару під час випадкових падінь.</p>
+<p><strong>Сумісність з MagSafe</strong><br>У корпус інтегровано магнітний модуль MagSafe, що забезпечує точне суміщення із сумісними зарядними пристроями, автомобільними тримачами, гаманцями та іншими аксесуарами. Магнітне кільце підтримує надійну фіксацію аксесуарів без необхідності знімати чохол.</p>
+<p><strong>Декоративна вставка з інтегрованим MagSafe</strong><br>Задню панель доповнює кольорова декоративна вставка з інтегрованим магнітним кільцем MagSafe. Вона створює виразний акцент, частково підкреслюючи дизайн Apple iPhone, а також приховує магнітний модуль, зберігаючи цілісний вигляд чохла.</p>
+<p><strong>Монолітний захист блоку камер</strong><br>Однією з конструктивних особливостей моделі став монолітний прозорий блок захисту камер. На відміну від окремих рамок навколо кожного об'єктива, він закриває всю зону камер, залишаючи точні отвори лише для оптики, спалаху та датчиків. Таке рішення допомагає захистити модуль камер від подряпин, потертостей і контакту з твердими поверхнями.</p>
+<p><strong>Точна посадка та зручний доступ</strong><br>Чохол точно повторює форму Apple iPhone, забезпечуючи вільний доступ до кнопок, роз'ємів і функціональних елементів без зміни звичного сценарію користування.</p>
+<p><strong>Особливості</strong></p>
+<ul>
+<li>Комбінована конструкція з полікарбонату та TPU.</li>
+<li>Термополіуретан Bayer із підвищеною стійкістю до пожовтіння.</li>
+<li>Сумісність із зарядними пристроями та аксесуарами MagSafe.</li>
+<li>Посилені кути для кращого поглинання ударних навантажень.</li>
+<li>Монолітний прозорий захист блоку камер.</li>
+<li>Декоративна вставка з інтегрованим MagSafe</li>
+</ul> ]]></description><categoryId>961647</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/41451/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/41451/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/41451/3/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>749</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">17 Pro, 18 Pro</param><param name="Список совместимых устройств товара">Apple iPhone 17 Pro; Apple iPhone 18 Pro</param><param name="EAN">2377700917449</param><param name="Артикул">91744</param></offer><offer id="14410850" available="false"><name>Чохол  Clear Hybrid MagCase для Apple iPhone 18 Pro / 17 Pro White (ARM) ArmorStandart 91748</name><quantity_in_stock>0</quantity_in_stock>
+<description><![CDATA[<p><strong>Чохол ArmorStandart Clear Hybrid MagCase</strong> розроблений для користувачів, які хочуть зберегти оригінальний вигляд Apple iPhone, не зменшуючи рівень захисту. Прозора конструкція підкреслює дизайн смартфона, а комбінована будова корпусу допомагає ефективно протистояти механічним впливам.</p>
+<p><strong>Комбінована конструкція з полікарбонату та TPU</strong><br>Основу чохла складає жорстка задня панель із полікарбонату, стійка до появи подряпин і помутніння. Бічна рамка виготовлена з термополіуретану Bayer, який має підвищену стійкість до пожовтіння та довше зберігає свої властивості. Еластичний матеріал щільно охоплює корпус смартфона, а посилені кути допомагають поглинати частину енергії удару під час випадкових падінь.</p>
+<p><strong>Сумісність з MagSafe</strong><br>У корпус інтегровано магнітний модуль MagSafe, що забезпечує точне суміщення із сумісними зарядними пристроями, автомобільними тримачами, гаманцями та іншими аксесуарами. Магнітне кільце підтримує надійну фіксацію аксесуарів без необхідності знімати чохол.</p>
+<p><strong>Декоративна вставка з інтегрованим MagSafe</strong><br>Задню панель доповнює кольорова декоративна вставка з інтегрованим магнітним кільцем MagSafe. Вона створює виразний акцент, частково підкреслюючи дизайн Apple iPhone, а також приховує магнітний модуль, зберігаючи цілісний вигляд чохла.</p>
+<p><strong>Монолітний захист блоку камер</strong><br>Однією з конструктивних особливостей моделі став монолітний прозорий блок захисту камер. На відміну від окремих рамок навколо кожного об'єктива, він закриває всю зону камер, залишаючи точні отвори лише для оптики, спалаху та датчиків. Таке рішення допомагає захистити модуль камер від подряпин, потертостей і контакту з твердими поверхнями.</p>
+<p><strong>Точна посадка та зручний доступ</strong><br>Чохол точно повторює форму Apple iPhone, забезпечуючи вільний доступ до кнопок, роз'ємів і функціональних елементів без зміни звичного сценарію користування.</p>
+<p><strong>Особливості</strong></p>
+<ul>
+<li>Комбінована конструкція з полікарбонату та TPU.</li>
+<li>Термополіуретан Bayer із підвищеною стійкістю до пожовтіння.</li>
+<li>Сумісність із зарядними пристроями та аксесуарами MagSafe.</li>
+<li>Посилені кути для кращого поглинання ударних навантажень.</li>
+<li>Монолітний прозорий захист блоку камер.</li>
+<li>Декоративна вставка з інтегрованим MagSafe</li>
+</ul> ]]></description><categoryId>961647</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/41468/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/41468/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/41468/3/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>749</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">17 Pro, 18 Pro</param><param name="Список совместимых устройств товара">Apple iPhone 17 Pro; Apple iPhone 18 Pro</param><param name="EAN">2377700917487</param><param name="Артикул">91748</param></offer><offer id="14410851" available="true"><name>Чохол  Clear Hybrid MagCase для Apple iPhone 18 Pro Max / 17 Pro Max Gardenia (ARM) ArmorStandart 91750</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>Чохол ArmorStandart Clear Hybrid MagCase</strong> розроблений для користувачів, які хочуть зберегти оригінальний вигляд Apple iPhone, не зменшуючи рівень захисту. Прозора конструкція підкреслює дизайн смартфона, а комбінована будова корпусу допомагає ефективно протистояти механічним впливам.</p>
+<p><strong>Комбінована конструкція з полікарбонату та TPU</strong><br>Основу чохла складає жорстка задня панель із полікарбонату, стійка до появи подряпин і помутніння. Бічна рамка виготовлена з термополіуретану Bayer, який має підвищену стійкість до пожовтіння та довше зберігає свої властивості. Еластичний матеріал щільно охоплює корпус смартфона, а посилені кути допомагають поглинати частину енергії удару під час випадкових падінь.</p>
+<p><strong>Сумісність з MagSafe</strong><br>У корпус інтегровано магнітний модуль MagSafe, що забезпечує точне суміщення із сумісними зарядними пристроями, автомобільними тримачами, гаманцями та іншими аксесуарами. Магнітне кільце підтримує надійну фіксацію аксесуарів без необхідності знімати чохол.</p>
+<p><strong>Декоративна вставка з інтегрованим MagSafe</strong><br>Задню панель доповнює кольорова декоративна вставка з інтегрованим магнітним кільцем MagSafe. Вона створює виразний акцент, частково підкреслюючи дизайн Apple iPhone, а також приховує магнітний модуль, зберігаючи цілісний вигляд чохла.</p>
+<p><strong>Монолітний захист блоку камер</strong><br>Однією з конструктивних особливостей моделі став монолітний прозорий блок захисту камер. На відміну від окремих рамок навколо кожного об'єктива, він закриває всю зону камер, залишаючи точні отвори лише для оптики, спалаху та датчиків. Таке рішення допомагає захистити модуль камер від подряпин, потертостей і контакту з твердими поверхнями.</p>
+<p><strong>Точна посадка та зручний доступ</strong><br>Чохол точно повторює форму Apple iPhone, забезпечуючи вільний доступ до кнопок, роз'ємів і функціональних елементів без зміни звичного сценарію користування.</p>
+<p><strong>Особливості</strong></p>
+<ul>
+<li>Комбінована конструкція з полікарбонату та TPU.</li>
+<li>Термополіуретан Bayer із підвищеною стійкістю до пожовтіння.</li>
+<li>Сумісність із зарядними пристроями та аксесуарами MagSafe.</li>
+<li>Посилені кути для кращого поглинання ударних навантажень.</li>
+<li>Монолітний прозорий захист блоку камер.</li>
+<li>Декоративна вставка з інтегрованим MagSafe</li>
+</ul> ]]></description><categoryId>961647</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/41454/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/41454/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/41454/3/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>749</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">17 Pro Max, 18 Pro Max</param><param name="Список совместимых устройств товара">Apple iPhone 17 Pro Max; Apple iPhone 18 Pro Max</param><param name="EAN">2377700917500</param><param name="Артикул">91750</param></offer><offer id="14410940" available="true"><name>Чохол  Clear Magsafe для Apple iPhone 13 Transparent (ARM) ArmorStandart 68050</name><quantity_in_stock>5</quantity_in_stock>
 <description><![CDATA[<p><b>Чохол ArmorStandart Clear Magsafe для Apple iPhone</b> - це стильний і надійний захист для вашого гаджета. Він виготовлений з високоякісних матеріалів, що забезпечують тривалу службу і надійний захист вашого смартфона.</p>
 <p><b>Витончений дизайн<br></b>Завдяки своєму ультратонкому дизайну, чохол зберігаючи його елегантний і сучасний вигляд. Крім того, ідеальна прозорість дозволяє демонструвати оригінальний колір вашого пристрою.</p>
 <p><b>Високоякісні матеріали</b><br>При виготовленні чохла використовуються тільки найкращі матеріали, що гарантують довгий термін служби.</p>
@@ -316282,4 +316485,64 @@ USB-C</strong>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33047/1/original.jpg</picture>
 <picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/33047/2/original.jpg</picture>
 <vendor>ArmorStandart</vendor>
-<price>699</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">15 Pro Max</param><param name="Список совместимых устройств товара">Apple iPhone 15 Pro Max</param><param name="EAN">2377700748586</param><param name="Артикул">74858</param></offer></offers></shop></yml_catalog>
+<price>699</price><param name="Совместимый бренд">Apple</param><param name="Совместимая серия">iPhone</param><param name="Совместимая модель">15 Pro Max</param><param name="Список совместимых устройств товара">Apple iPhone 15 Pro Max</param><param name="EAN">2377700748586</param><param name="Артикул">74858</param></offer><offer id="14410945" available="true"><name>Захисне скло  Glass.CR для Xiaomi Pad 7 / 7 Pro (ARM) ArmorStandart 74572</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>Захисне скло ArmorStandart</strong> є чудовим захистом для дисплея вашого смартфона. Воно має якісне олеофобне покриття, яке перешкоджає появі відбитків пальців.</p><p><strong>Скло прекрасно</strong> захищає дисплей смартфона не тільки від подряпин, але й від інших різновидів ушкоджень.</p><p><strong>Скло 2.5D</strong> — сумісне з будь-яким типом чохлів. Case-friendly — всі моделі чохла не загинають краї захисного скла.</p><p><strong>Переваги:</strong></p><ul><li>Просто встановити</li><li>Стійкість до подряпин</li><li>Сумісність із чохлами всіх різновидів «Case friendly»</li><li>Олеофобне покриття</li><li>Прекрасна чутливість екрана</li><li>Ідеальне передавання кольору</li></ul> ]]></description><categoryId>924821</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/36506/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/36506/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/36506/3/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/36506/4/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>399</price><param name="Совместимый бренд">Xiaomi</param><param name="Совместимая серия">Pad</param><param name="Совместимая модель">7 Pro, 7</param><param name="Список совместимых устройств товара">Xiaomi Pad 7 Pro; Xiaomi Pad 7</param><param name="EAN">2377700745721</param><param name="Артикул">74572</param></offer><offer id="14410946" available="true"><name>Кабель  Core USB-A to 8-pin (Lightning) 1m Black (ARM) ArmorStandart 94638</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>Кабель ArmorStandart Core USB-A to 8-pin 1m </strong>призначений для заряджання та передачі даних між пристроями Apple з роз’ємом Lightning і сумісним обладнанням з USB-A. Підтримка потужності до 12 Вт, мідні жили та гнучка PVC-оболонка формують конструкцію, розраховану на регулярне використання вдома, в офісі або під час подорожей.</p><p><strong>Заряджання потужністю до 12 Вт</strong><br>Кабель підтримує передачу живлення з параметрами 5 В/2,4 А та максимальною потужністю до 12 Вт. Це дозволяє використовувати його для заряджання сумісних моделей iPhone та інших пристроїв Apple із роз’ємом Lightning від мережевих адаптерів USB-A, павербанків та інших джерел живлення. Фактична потужність заряджання залежить від характеристик підключеного пристрою та джерела живлення.</p><p>М<strong>ідні жили для передачі живлення та даних</strong><br>Внутрішня конструкція ArmorStandart Core побудована на мідних провідниках, які забезпечують передачу електричного струму та даних між підключеними пристроями. Кабель підтримує не лише заряджання, а й синхронізацію з комп’ютером, дозволяючи переносити фотографії, відео, документи та інші файли через сумісне програмне забезпечення.</p><p><strong>Гнучка PVC-оболонка та стійкість до перегинів</strong><br>Зовнішня оболонка з полівінілхлориду (PVC) забезпечує ізоляцію внутрішніх провідників і допомагає захистити їх від механічного впливу. Матеріал зберігає необхідну гнучкість під час підключення та прокладання кабелю, а конструкція зі стійкістю до перегинів зменшує ризик пошкоджень у процесі регулярного використання. Це особливо актуально для ділянок поблизу конекторів, які найчастіше зазнають згинання під час експлуатації.</p><p><strong>Зручне підключення та сумісність із пристроями Apple</strong><br>Довжина 1 метр дозволяє розмістити пристрій на комфортній відстані від зарядного адаптера, павербанка або комп’ютера. Конектори USB-A та 8-pin (Lightning) забезпечують підключення до відповідних інтерфейсів без додаткових перехідників. Кабель підтримує заряджання та передачу даних, що дозволяє використовувати один аксесуар для різних завдань.</p><strong>Характеристики:</strong><br><ul><li>Тип: кабель для заряджання та передачі даних</li><li>Конектори: USB-A — 8-pin (Lightning)</li><li>Максимальна потужність: 12 Вт</li><li>Параметри живлення: 5 В/2,4 А</li><li>Матеріал оболонки: PVC (полівінілхлорид)</li><li>Провідники: мідні жили</li><li>Довжина: 1 м</li><li>Колір: чорний</li></ul><strong>Особливості:</strong><br><ul><li>Підтримка заряджання потужністю до 12 Вт</li><li>Сумісність із пристроями Apple з роз’ємом Lightning</li><li>Заряджання та передача даних через один кабель</li><li>Мідні жили для передачі живлення та даних</li><li>Гнучка PVC-оболонка зі стійкістю до перегинів</li><li>Довжина 1 м для зручного підключення до зарядного обладнання та комп’ютерів</li></ul> ]]></description><categoryId>961664</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/43123/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/43123/2/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>199</price><param name="EAN">2377700946388</param><param name="Артикул">94638</param></offer><offer id="14410947" available="true"><name>Кабель  Core USB-A to USB-C 1m Black (ARM) ArmorStandart 94637</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>Кабель ArmorStandart Core USB-A to USB-C 1m</strong> призначений для заряджання та передачі даних між пристроями з роз’ємом USB-C і сумісним обладнанням з USB-A. Підтримка потужності до 12 Вт, мідні жили та гнучка PVC-оболонка формують конструкцію, розраховану на регулярне використання вдома, в офісі або під час подорожей.</p><p><strong>Заряджання потужністю до 12 Вт</strong><br>Кабель підтримує передачу живлення з параметрами 5 В/2,4 А та максимальною потужністю до 12 Вт. Це дозволяє використовувати його для заряджання смартфонів, навушників, планшетів та інших сумісних пристроїв із роз’ємом USB-C від мережевих адаптерів USB-A, павербанків та інших джерел живлення. Фактична потужність заряджання залежить від характеристик підключеного пристрою та джерела живлення.</p><p>М<strong>ідні жили для передачі живлення та даних</strong><br>Внутрішня конструкція ArmorStandart Core побудована на мідних провідниках, які забезпечують передачу електричного струму та даних між підключеними пристроями. Кабель підтримує не лише заряджання, а й синхронізацію з комп’ютером, дозволяючи переносити фотографії, відео, документи та інші файли між сумісними пристроями. Поєднання функцій заряджання та передачі даних дозволяє використовувати один кабель для різних завдань.</p><p><strong>Гнучка PVC-оболонка та стійкість до заломів</strong><br>Зовнішня оболонка з полівінілхлориду (PVC) забезпечує ізоляцію внутрішніх провідників і допомагає захистити їх від механічного впливу. Матеріал зберігає необхідну гнучкість під час підключення та прокладання кабелю, а конструкція зі стійкістю до заломів і перегинів допомагає зменшити ризик пошкоджень у процесі регулярного використання. Це особливо актуально для ділянок поблизу конекторів, які найчастіше зазнають механічного навантаження під час експлуатації.</p><p><strong>Широка сумісність із пристроями USB-C</strong><br>Конектори USB-A та USB-C дозволяють підключати сумісні смартфони, планшети, бездротові навушники, портативні аксесуари та інші пристрої до зарядного обладнання й комп’ютерів із портом USB-A. Довжина 1 метр забезпечує комфортну відстань для підключення без зайвої довжини кабелю, що зручно під час заряджання на робочому столі, біля розетки або від павербанка.</p><strong>Характеристики:</strong><br><ul><li>Тип: кабель для заряджання та передачі даних</li><li>Конектори: USB-A — USB-C</li><li>Максимальна потужність: 12 Вт</li><li>Параметри живлення: 5 В/2,4 А</li><li>Матеріал оболонки: PVC (полівінілхлорид)</li><li>Провідники: мідні жили</li><li>Довжина: 1 м</li><li>Колір: чорний</li></ul><strong>Особливості:</strong><br><ul><li>Підтримка заряджання потужністю до 12 Вт</li><li>Сумісність із широким спектром пристроїв USB-C</li><li>Заряджання та передача даних через один кабель</li><li>Мідні жили для передачі живлення та даних</li><li>Гнучка PVC-оболонка зі стійкістю до заломів і перегинів</li><li>Довжина 1 м для зручного підключення до зарядного обладнання та комп’ютерів</li></ul> ]]></description><categoryId>961664</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/43122/1/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>189</price><param name="EAN">2377700946371</param><param name="Артикул">94637</param></offer><offer id="14410948" available="true"><name>Кабель  Core USB-C to 8-pin (Lightning) 1m Black (ARM) ArmorStandart 94706</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>Кабель ArmorStandart Core USB-C to 8-pin 1m Black</strong> призначений для заряджання та передачі даних між пристроями Apple з роз’ємом Lightning і сумісним обладнанням з USB-C. Підтримка технології Power Delivery з потужністю до 27 Вт забезпечує можливість швидкого заряджання сумісних моделей iPhone, а конструкція з гнучкою TPE-оболонкою та мідними жилами розрахована на регулярне використання.</p><p><strong>Швидке заряджання Power Delivery до 27 Вт</strong><br>Кабель підтримує технологію Power Delivery з максимальною потужністю до 27 Вт і параметрами живлення 5 В/3 А та 9 В/3 А. Це дозволяє використовувати його зі сумісними зарядними адаптерами USB-C PD для швидкого поповнення заряду iPhone та інших пристроїв Apple із роз’ємом Lightning. Фактична потужність заряджання залежить від характеристик підключеного пристрою та джерела живлення.</p><p><strong>Мідні жили для передачі живлення та даних</strong><br>Внутрішня конструкція кабелю побудована на мідних провідниках, які забезпечують передачу електричного струму та даних між підключеними пристроями. ArmorStandart Core підтримує не лише заряджання, а й синхронізацію з комп’ютером, дозволяючи переносити фотографії, відео, документи та інші файли через сумісне програмне забезпечення.</p><p><strong>Гнучка конструкція та стійкість до перегинів</strong><br>Зовнішня оболонка з термопластичного еластомеру (TPE) забезпечує гнучкість кабелю та допомагає зменшити механічне навантаження під час згинання. Корпуси конекторів виготовлені з ABS-пластику, який характеризується жорсткістю та стійкістю до механічних впливів. Поєднання матеріалів сприяє збереженню цілісності конструкції під час регулярного підключення, від’єднання та транспортування.</p><p><strong>Оптимальна довжина для повсякденних завдань</strong><br>Довжина 1 метр дозволяє комфортно підключати пристрій до мережевого зарядного адаптера, павербанка або комп’ютера без зайвої довжини кабелю. Конектори USB-C та 8-pin (Lightning) забезпечують сумісність із відповідними інтерфейсами, а чорне виконання доповнює практичну конструкцію серії ArmorStandart Core.</p><strong>Характеристики</strong>:<br><ul><li>Тип: кабель для заряджання та передачі даних</li><li>Конектори: USB-C — 8-pin (Lightning)</li><li>Максимальна потужність: 27 Вт</li><li>Параметри живлення: 5 В/3 А, 9 В/3 А</li><li>Технологія швидкого заряджання: Power Delivery (PD)</li><li>Матеріали: TPE, ABS</li><li>Провідники: мідні жили</li><li>Довжина: 1 м</li><li>Колір: чорний</li></ul><strong>Особливості</strong>:<br><ul><li>Підтримка швидкого заряджання Power Delivery до 27 Вт</li><li>Сумісність із пристроями Apple з роз’ємом Lightning</li><li>Заряджання та передача даних через один кабель</li><li>Мідні жили для передачі живлення та даних</li><li>Гнучка TPE-оболонка, стійка до перегинів</li><li>Корпуси конекторів з ABS-пластику</li><li>Довжина 1 м для зручного підключення</li></ul> ]]></description><categoryId>961664</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/43174/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/43174/2/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>249</price><param name="EAN">2377700947064</param><param name="Артикул">94706</param></offer><offer id="14410949" available="true"><name>Кабель  Core USB-C to USB-C 60W 1m Black (ARM) ArmorStandart 94639</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>Кабель ArmorStandart Core USB-C to USB-C 60W 1m</strong> призначений для швидкого заряджання та передачі даних між пристроями з роз’ємами USB-C. Підтримка потужності до 60 Вт за технологією Power Delivery дозволяє використовувати його зі смартфонами, планшетами та сумісними ноутбуками, а зовнішнє нейлонове плетіння забезпечує додатковий захист від механічного зношування.</p><p><strong>Швидке заряджання Power Delivery до 60 Вт</strong><br>Кабель підтримує передачу живлення з максимальною потужністю до 60 Вт за параметрів 20 В/3 А. Сумісність із технологіями Power Delivery (PD 2.0/3.0) та Quick Charge (QC 3.0/4.0) дозволяє використовувати його з відповідними зарядними адаптерами та пристроями, зокрема смартфонами, планшетами й ноутбуками, які підтримують заряджання через USB-C. Залежно від характеристик підключеного обладнання можуть використовуватися різні режими живлення — від 5 В/3 А до 20 В/3 А, тоді як фактична потужність визначається можливостями зарядного пристрою та гаджета.</p><p><strong>Нейлонове плетіння для додаткового захисту</strong><br>Зовнішня оболонка ArmorStandart Core виконана у вигляді нейлонового плетіння, яке утворює захисний шар навколо кабелю. Така конструкція допомагає протистояти стиранню, тертю та механічному впливу під час регулярного використання. Плетена структура також зберігає гнучкість кабелю, дозволяючи зручно прокладати його на робочому столі, згортати для транспортування та використовувати в умовах частого підключення.</p><p><strong>Заряджання та передача даних через один кабель</strong><br>ArmorStandart Core підтримує не лише передачу живлення, а й синхронізацію даних між сумісними пристроями. Завдяки конекторам USB-C з обох боків кабель можна використовувати для підключення смартфона або планшета до комп’ютера, передавання фотографій, відео, документів та інших файлів. Це дозволяє виконувати заряджання й обмін даними без необхідності використовувати окремі кабелі для кожного завдання.</p><p><strong>Широка сумісність із пристроями USB-C</strong><br>Конфігурація USB-C — USB-C забезпечує підключення до мережевих зарядних адаптерів, павербанків, ноутбуків та іншого обладнання з відповідними портами. Потужності до 60 Вт достатньо для заряджання багатьох смартфонів, планшетів і ноутбуків, розрахованих на такий рівень живлення. Довжина 1 метр забезпечує зручну відстань між пристроями, а чорне виконання доповнює практичну конструкцію серії ArmorStandart Core.</p><strong>Характеристики</strong><br><ul><li>Тип: кабель для заряджання та передачі даних</li><li>Конектори: USB-C (Male) — USB-C (Male)</li><li>Максимальна потужність: 60 Вт</li><li>Максимальна напруга: 20 В</li><li>Максимальна сила струму: 3 А</li><li>Режими живлення із сумісним обладнанням: 5 В/3 А (15 Вт), 9 В/3 А (27 Вт), 12 В/3 А (36 Вт), 15 В/3 А (45 Вт), 20 В/3 А (60 Вт)</li><li>Технології швидкого заряджання: Power Delivery (PD 2.0/3.0), Quick Charge (QC 3.0/4.0)</li><li>Функції: заряджання та передача даних (Data Sync)</li><li>Матеріал зовнішнього покриття: нейлонове плетіння (Braided)</li><li>Довжина: 1 м</li><li>Колір: чорний</li></ul><strong>Особливості</strong><br><ul><li>Підтримка швидкого заряджання Power Delivery до 60 Вт</li><li>Максимальні параметри живлення 20 В/3 А</li><li>Сумісність із технологіями PD 2.0/3.0 та QC 3.0/4.0</li><li>Заряджання смартфонів, планшетів і сумісних ноутбуків через USB-C</li><li>Передача даних та синхронізація між сумісними пристроями</li><li>Нейлонове плетіння для додаткового захисту від стирання та механічного зношування</li><li>Двостороння конфігурація USB-C — USB-C</li><li>Довжина 1 м для зручного підключення до зарядного обладнання</li></ul> ]]></description><categoryId>961664</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/43124/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/43124/2/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>249</price><param name="EAN">2377700946395</param><param name="Артикул">94639</param></offer><offer id="14410955" available="true"><name>Чохол  ICON для Xiaomi Redmi Note 17 Pro 5G Camera cover Winter Blue (ARM) ArmorStandart 93432</name><quantity_in_stock>5</quantity_in_stock>
+<description><![CDATA[<p><strong>ICON</strong> &amp;mdash; серія чохлів, створена для захисту смартфона від подряпин, потертостей і наслідків випадкових ударів. Основою конструкції став термополіуретан (TPU), який забезпечує щільне прилягання до корпусу та допомагає зменшувати вплив механічних навантажень під час повсякденного користування.</p>
+<p><strong>Чохол охоплює задню панель, бокові грані та кути смартфона</strong>, створюючи додатковий захисний бар'єр від зовнішніх впливів. Гнучкий матеріал добре тримає форму, щільно фіксується на пристрої та зберігає свої властивості навіть після тривалого використання.</p>
+<p><strong>Внутрішня поверхня доповнена м'якою підкладкою з мікрофібри</strong>. Вона контактує безпосередньо з корпусом смартфона та допомагає захищати його від дрібних потертостей і слідів, які можуть з'являтися під час експлуатації.</p>
+<p><strong>Для додаткового захисту конструкція передбачає підняті краї навколо дисплея та блока камер.</strong> Це допомагає зменшити контакт скла й об'єктивів із поверхнями під час розміщення смартфона екраном або камерами донизу.</p>
+<p><strong>Чохол не перешкоджає доступу до портів, динаміків і мікрофонів</strong>, а дубльовані кнопки забезпечують зручне керування всіма функціями пристрою без необхідності знімати чохол. Серія ICON також сумісна з більшістю захисних стекол, що дозволяє використовувати комплексний захист смартфона.<br><b></b></p>
+<p><b>Особливості:</b></p>
+<ul>
+<li>Матеріал: термополіуретан (TPU)</li>
+<li>Захист корпусу по всьому периметру</li>
+<li>Протиударна конструкція</li>
+<li>М'яка підкладка з мікрофібри</li>
+<li>Підняті краї навколо дисплея та камер</li>
+<li>Дубльовані кнопки</li>
+<li>Сумісність із більшістю захисних стекол</li>
+<li>Форм-фактор: чохол-накладка</li>
+<li>Захист від подряпин і потертостей</li>
+<li>Точний доступ до всіх функціональних елементів смартфона</li>
+</ul> ]]></description><categoryId>939405</categoryId>
+<currencyId>UAH</currencyId>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/42326/1/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/42326/2/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/42326/3/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/42326/4/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/42326/5/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/42326/6/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/42326/7/original.jpg</picture>
+<picture>https://bonocase.com.ua/Media/shop-28442/_imports/img/products/42326/8/original.jpg</picture>
+<vendor>ArmorStandart</vendor>
+<price>349</price><param name="Совместимый бренд">Xiaomi</param><param name="Совместимая серия">Redmi</param><param name="Совместимая модель">Note 17 Pro 5G</param><param name="Список совместимых устройств товара">Xiaomi Redmi Note 17 Pro 5G</param><param name="EAN">2377700934323</param><param name="Артикул">93432</param></offer></offers></shop></yml_catalog>
